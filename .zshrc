@@ -168,8 +168,6 @@ eval "$(starship init zsh)"
 export PATH=$PATH:/home/Jacob/.spicetify
 export PATH=$PATH:/home/Jacob/Downloads/Digital-Logic-Sim
 
-GROQ_API_KEY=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
-
 export GROQ_API_KEY
 export JAVA_HOME=/usr/lib/jvm/java-17-openjdk
 export PATH="$JAVA_HOME/bin:$PATH"
